@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ashley Masiga Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        brand: "#8B5CF6"
+      }
+    }
+  }
+}
+</script>
+</head>
+
+<body class="text-white">
+
+<!-- BACKGROUND -->
+<div class="fixed inset-0 -z-10">
+  <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+       class="h-full w-full object-cover"/>
+  <div class="absolute inset-0 bg-black/75"></div>
+</div>
+
+<div class="max-w-6xl mx-auto px-6 py-10">
+
+<!-- NAV -->
+<header class="flex justify-between items-center">
+  <h1 class="text-xl font-bold text-brand">Ashley Masiga</h1>
+
+  <nav class="space-x-6 text-sm text-white/80">
+    <a href="#about" class="hover:text-white">About</a>
+    <a href="#education" class="hover:text-white">Education</a>
+    <a href="#work" class="hover:text-white">Work</a>
+    <a href="#portfolio" class="hover:text-white">Portfolio</a>
+    <a href="#contact" class="hover:text-white">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO / ABOUT -->
+<section id="about" class="mt-16 grid md:grid-cols-2 gap-10 items-center">
+
+  <div>
+    <p class="text-brand uppercase tracking-widest text-sm">
+      Full Stack Developer • Cybersecurity Learner
+    </p>
+
+    <h2 class="text-4xl md:text-5xl font-bold mt-4 leading-tight">
+      Hi, I’m Ashley Masiga
+    </h2>
+
+    <p class="mt-6 text-white/70 leading-relaxed">
+      I am a full stack developer passionate about building clean and responsive websites.
+      I enjoy turning ideas into real digital products and I am currently expanding my skills in cybersecurity.
+    </p>
+
+    <div class="mt-8 flex gap-4">
+      <a href="#portfolio" class="bg-brand px-6 py-3 rounded-full font-semibold">
+        View Portfolio
+      </a>
+      <a href="#contact" class="border border-white/30 px-6 py-3 rounded-full">
+        Contact Me
+      </a>
+    </div>
+  </div>
+
+  <img
+    src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d"
+    class="rounded-2xl shadow-2xl"
+  />
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="mt-24">
+  <h2 class="text-2xl font-bold mb-8">Education</h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-2xl border border-white/10">
+      <h3 class="text-lg font-semibold">Full Stack Development</h3>
+      <p class="text-brand">GoMyCode (2024)</p>
+      <p class="text-white/70 mt-2">
+        Learned HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB.
+      </p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-2xl border border-white/10">
+      <h3 class="text-lg font-semibold">Cybersecurity</h3>
+      <p class="text-brand">ALX (Currently studying)</p>
+      <p class="text-white/70 mt-2">
+        Learning network security, ethical hacking, Linux, and system protection.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="mt-24">
+  <h2 class="text-2xl font-bold mb-8">What I Do</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-2xl border border-white/10">
+      <h3 class="font-semibold">Frontend Development</h3>
+      <p class="text-white/70 mt-2">React, Tailwind CSS, responsive UI design.</p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-2xl border border-white/10">
+      <h3 class="font-semibold">Backend Development</h3>
+      <p class="text-white/70 mt-2">Node.js, Express, APIs, databases.</p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-2xl border border-white/10">
+      <h3 class="font-semibold">Cybersecurity</h3>
+      <p class="text-white/70 mt-2">Learning ethical hacking & security fundamentals.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="mt-24">
+
+  <h2 class="text-2xl font-bold text-center">Portfolio</h2>
+  <p class="text-white/70 mt-3 text-center max-w-2xl mx-auto">
+    Here are some of the projects I have built using modern web technologies.
+    Each project demonstrates my skills in frontend, backend, and full stack development.
+  </p>
+
+  <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <!-- PROJECT 1 -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+           class="h-44 w-full object-cover" />
+
+      <div class="p-5">
+        <h3 class="text-lg font-semibold">E-Commerce Website</h3>
+
+        <p class="text-white/70 text-sm mt-2">
+          A fully responsive online shopping platform with product listings, cart functionality, and modern UI design.
+        </p>
+
+        <div class="mt-3 text-xs text-white/60">
+          <p><span class="text-brand font-semibold">Role:</span> Frontend Developer</p>
+          <p><span class="text-brand font-semibold">Stack:</span> React, Tailwind CSS, JavaScript</p>
+        </div>
+
+        <div class="mt-4">
+          <a href="https://github.com/Masigacodes"
+             target="_blank"
+             class="inline-block text-sm bg-brand px-5 py-2 rounded-full font-semibold hover:bg-[#6d28d9] transition">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d"
+           class="h-44 w-full object-cover" />
+
+      <div class="p-5">
+        <h3 class="text-lg font-semibold">Job Board Platform</h3>
+
+        <p class="text-white/70 text-sm mt-2">
+          A MERN stack job board where users can browse jobs, apply, and recruiters can post opportunities.
+        </p>
+
+        <div class="mt-3 text-xs text-white/60">
+          <p><span class="text-brand font-semibold">Role:</span> Full Stack Developer</p>
+          <p><span class="text-brand font-semibold">Stack:</span> MongoDB, Express, React, Node.js</p>
+        </div>
+
+        <div class="mt-4">
+          <a href="https://github.com/Masigacodes"
+             target="_blank"
+             class="inline-block text-sm bg-brand px-5 py-2 rounded-full font-semibold hover:bg-[#6d28d9] transition">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT 3 (FIXED) -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+           class="h-44 w-full object-cover" />
+
+      <div class="p-5">
+        <h3 class="text-lg font-semibold">Cybersecurity Dashboard</h3>
+
+        <p class="text-white/70 text-sm mt-2">
+          A security monitoring interface that displays system activity, threats, and basic network analysis.
+        </p>
+
+        <div class="mt-3 text-xs text-white/60">
+          <p><span class="text-brand font-semibold">Role:</span> UI Developer</p>
+          <p><span class="text-brand font-semibold">Stack:</span> HTML, Tailwind CSS, JavaScript</p>
+        </div>
+
+        <div class="mt-4">
+          <a href="https://github.com/Masigacodes"
+             target="_blank"
+             class="inline-block text-sm bg-brand px-5 py-2 rounded-full font-semibold hover:bg-[#6d28d9] transition">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  
+
+<!-- CONTACT -->
+<section id="contact" class="mt-24">
+
+  <div class="text-center">
+    <h2 class="text-2xl font-bold">Let’s Work Together</h2>
+    <p class="text-white/70 mt-3">
+      I’m available for internships, freelance work, and collaboration.
+    </p>
+  </div>
+
+  <!-- ELEVATOR PITCH VIDEO -->
+<section class="mt-24 text-center">
+
+  <h2 class="text-2xl font-bold">Elevator Pitch</h2>
+  <p class="text-white/70 mt-3">
+    Watch my short introduction video where I talk about who I am and what I do.
+  </p>
+
+  <!-- VIDEO CONTAINER -->
+  <div class="mt-8 max-w-3xl mx-auto">
+
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-4 shadow-xl">
+
+      <!-- REPLACE VIDEO_ID -->
+      <div class="aspect-video rounded-xl overflow-hidden">
+
+        <iframe
+          class="w-full h-full"
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="Elevator Pitch Video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <p class="text-xs text-white/50 mt-4">
+    *This is a placeholder video. Please replace "VIDEO_ID" in the iframe src with the actual YouTube video ID of your elevator pitch.
+  </p>
+
+</section>
+
+  <!-- CONTACT INFO CARDS -->
+  <div class="mt-10 grid md:grid-cols-3 gap-6 text-center">
+
+    <!-- PHONE -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-6">
+      <h3 class="font-semibold text-brand">Phone</h3>
+      <p class="mt-2 text-white/80">+254 074 841 0270</p>
+    </div>
+
+    <!-- LINKEDIN -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-6">
+      <h3 class="font-semibold text-brand">LinkedIn</h3>
+      <a href="https://www.linkedin.com/in/ashley-masiga"
+         target="_blank"
+         class="mt-2 block text-white/80 hover:text-white underline">
+        View Profile
+      </a>
+    </div>
+
+    <!-- GITHUB -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-6">
+      <h3 class="font-semibold text-brand">GitHub</h3>
+      <a href="https://github.com/Masigacodes"
+         target="_blank"
+         class="mt-2 block text-white/80 hover:text-white underline">
+        View Projects
+      </a>
+    </div>
+
+  </div>
+
+  <!-- EMAIL BUTTON -->
+  <div class="text-center mt-10">
+    <a href="mailto:ashleymasiga17@gmail.com"
+       class="inline-block bg-brand px-8 py-3 rounded-full font-semibold">
+      Email Me
+    </a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-24 text-center text-white/50 text-sm">
+  © 2026 Ashley Masiga — All rights reserved
+</footer>
+
+</div>
+</body>
+</html>
