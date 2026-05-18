@@ -72,8 +72,7 @@ tailwind.config = {
   </div>
 
   <img
-    src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d"
-    class="rounded-2xl shadow-2xl"
+   <img src="assets/images/profile.jpg" class="rounded-2xl shadow-2xl">
   />
 
 </section>
@@ -250,14 +249,10 @@ tailwind.config = {
       <!-- REPLACE VIDEO_ID -->
       <div class="aspect-video rounded-xl overflow-hidden">
 
-        <iframe
-          class="w-full h-full"
-          src="https://www.youtube.com/embed/VIDEO_ID"
-          title="Elevator Pitch Video"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen
-        ></iframe>
+       <video class="w-full h-full rounded-2xl shadow-2xl" controls>
+  <source src="assets/videos/my-video.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
       </div>
 
@@ -266,7 +261,7 @@ tailwind.config = {
   </div>
 
   <p class="text-xs text-white/50 mt-4">
-    *This is a placeholder video. Please replace "VIDEO_ID" in the iframe src with the actual YouTube video ID of your elevator pitch.
+    <!--This is a placeholder video. Please replace "VIDEO_ID" in the iframe src with the actual YouTube video ID of your elevator pitch. -->
   </p>
 
 </section>
